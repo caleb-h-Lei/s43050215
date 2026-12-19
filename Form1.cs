@@ -54,27 +54,27 @@ namespace s43050215
                 s += $"{checkBox3.Text}+50じ ";//盢嘿s﹃
                 d += 50;//  盢基d跑计
             }
-            sum = sum1[comboBox1.SelectedIndex] * sum2[comboBox2.SelectedIndex] + d;//
-            total = sum * Convert.ToInt32(textBox1.Text);
-            listBox1.Items.Add($"{comboBox1.Text} {comboBox2.Text} {s} {textBox1.Text} 狹");
-            msg += $"{comboBox1.Text} {comboBox2.Text} {s} {sum}じ {textBox1.Text} 狹 {total}じ\n";
-            total1 += total;
+            sum = sum1[comboBox1.SelectedIndex] * sum2[comboBox2.SelectedIndex] + d;//基膀计*狹秖ぇ癸莱计+基
+            total = sum * Convert.ToInt32(textBox1.Text);//羆基=虫狹基*计秖
+            listBox1.Items.Add($"{comboBox1.Text} {comboBox2.Text} {s} {textBox1.Text} 狹");//盢都嘿甧秖计秖listBox1
+            msg += $"{comboBox1.Text} {comboBox2.Text} {s} {sum}じ {textBox1.Text} 狹 {total}じ\n";//盢都嘿甧秖虫狹基计秖羆基msg﹃
+            total1 += total;//盢羆基total1跑计
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            listBox1.Items.Clear();
-            msg = "";
-            total1 = 0;
+            listBox1.Items.Clear();//睲埃listBox1柑ず甧
+            msg = "";//埃﹃ず甧
+            total1 = 0;//盢total1跑计竚0Ω璸基
         }
 
         private void button3_Click(object sender, EventArgs e)
         {
-            msg += $"璸{total1}じ";
-            MessageBox.Show(msg, "参璸");
-            msg = "";
-            total1 = 0;
-            listBox1.Items.Clear();
+            msg += $"璸{total1}じ";//羆基峨﹃
+            MessageBox.Show(msg, "参璸");//盢﹃ず甧陪ボMessageBox,既氨硂˙,絋粄磅︽˙
+            msg = "";//睲﹃ず甧
+            total1 = 0;//盢total1跑计竚0
+            listBox1.Items.Clear();//睲埃listBox1柑ず甧
         }
     }
 }
